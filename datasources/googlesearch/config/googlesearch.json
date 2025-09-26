@@ -1,0 +1,28 @@
+{
+  "id": "googlesearch",
+  "specversion": "1.0",
+  "title": "Product",
+  "description": "A product in the catalog",
+  "type": "object",
+  "properties": {
+    "productId": {
+      "description": "The unique identifier for a product",
+      "type": "integer"
+    },
+    "productName": {
+      "description": "Name of the product",
+      "type": "string"
+    }
+  },
+  "urlHome": "http://www.google.com",
+  "configFiles": {
+    "config_credentials": "googlesearch_cred.json",
+    "config_accounts": "googlesearch_account.json"
+  },
+  "comment01": "just a comment section",
+  "comment02": "just a comment section",
+  "environments": [
+    "dev",
+    "prod"
+  ]
+}

@@ -1,0 +1,89 @@
+{
+    "reportingEngine": "PLATFORM",
+    "report": "YOUTUBE_VIDEO_INSIGHTS_TREND",
+    "startTime": __TIMEFROM__ ,     
+    "endTime": __TIMETO__ ,
+    "timeZone": "Asia/Seoul",
+    "pageSize": 2000,
+    "page": 0,
+    "filters": [
+    	{
+	      "dimensionName": "IS_SPONSORED",
+	      "filterType": "IN",
+	      "values": [
+	          "false"
+	      ],
+	      "details": {}
+	    },{
+	      "dimensionName": "ACCOUNT_CUSTOM_PROPERTY",
+	      "filterType": "EXISTS",
+	      "values": [
+	          "true"
+	      ],
+	      "details": {
+	      	"srcType": "CUSTOM",
+		"clientId": 5963,
+		"fieldName": "57a4dd75e4b0846d2d1c1277"
+		}
+	    },{
+	      "dimensionName": "SN_MESSAGE_TYPE",
+	      "filterType": "IN",
+	      "values": [
+	          2
+	      ],
+	      "details":{}
+	    },{
+	      "dimensionName": "OUTBOUND_CUSTOM_PROPERTY",
+	      "filterType": "IN",
+	      "values": [
+	          "HA"
+	      ],
+	      "details":{"srcType":"CUSTOM","fieldName":"5983cf27e4b03bb13d56dd03"}
+	    },{
+	      "dimensionName": "CLIENT_ID",
+	      "filterType": "IN",
+	      "values": [
+	          7366
+	      ],
+	      "details":{}
+	    }
+    	],
+     "groupBys": [
+        {
+            "heading": "ACCOUNT_ID",
+            "dimensionName": "ACCOUNT_ID",
+            "groupType": "FIELD"
+        },{
+            "heading": "COUNTRY",
+            "dimensionName": "ACCOUNT_CUSTOM_PROPERTY",
+            "groupType": "FIELD",
+            "details": {
+            "srcType": "CUSTOM",
+            "clientId": 5963,
+            "fieldName": "57a4dd75e4b0846d2d1c1277",
+            "isSecureField": "false"
+          }
+        },{
+            "heading": "SN_TYPE",
+            "dimensionName": "SN_TYPE",
+            "groupType": "FIELD"
+        }
+    ],
+    "projections": [
+    	{
+         "heading": "YOUTUBE_ENGAGEMENT",
+	     "measurementName": "YOUTUBE_BASIC_ENGAGEMENT_TREND1020",
+	     "aggregateFunction": "SUM"
+    	},{
+         "heading": "YOUTUBE_ENGAGEMENT_REACH",
+	     "measurementName": "YOUTUBE_VIDEO_VIEWS",
+	     "aggregateFunction": "SUM"
+    	}
+    ],
+    "sorts": [
+	    {
+	      "heading": "ACCOUNT_CUSTOM_PROPERTY",
+	      "order": "ASC"
+	    }
+	  ]
+}

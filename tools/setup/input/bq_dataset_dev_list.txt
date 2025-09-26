@@ -1,0 +1,18 @@
+# dataset,description,key,value,key,value
+0100_dev_lge_rd_gmp_cm,DEV GMP CM,environment,dev,createdby,aaron.ko,createdate,20220617
+0101_dev_lge_rd_gmp_dv,DEV GMP DV,environment,dev,createdby,aaron.ko,createdate,20220617
+0102_dev_lge_rd_gmp_sa,DEV GMP SA,environment,dev,createdby,aaron.ko,createdate,20220617
+0110_dev_lge_rd_ga,DEV GMP GA,environment,dev,createdby,aaron.ko,createdate,20220617
+0120_dev_lge_rd_adobeanalytics,DEV Adobe Analytics,environment,dev,createdby,aaron.ko,createdate,20220617
+0121_dev_lge_rd_sprinklr,DEV Sprinklr,environment,dev,createdby,aaron.ko,createdate,20220617
+0122_dev_lge_rd_flixmedia,DEV FlixMedia,environment,dev,createdby,aaron.ko,createdate,20220617
+0123_dev_lge_rd_googlesearch,DEV Google Search Console,environment,dev,createdby,aaron.ko,createdate,20220617
+0124_dev_lge_rd_brightcove,DEV BrightCove,environment,dev,createdby,aaron.ko,createdate,20220617
+0125_dev_lge_rd_edge,DEV Edge,environment,dev,createdby,aaron.ko,createdate,20220617
+0126_dev_lge_rd_bing,DEV Bing,environment,dev,createdby,aaron.ko,createdate,20220617
+0127_dev_lge_rd_concentrix,DEV Concentrix,environment,dev,createdby,aaron.ko,createdate,20220617
+0130_dev_lge_rd_magento,DEV Magento,environment,dev,createdby,aaron.ko,createdate,20220617
+0131_dev_lge_rd_gerp,DEV GERP,environment,dev,createdby,aaron.ko,createdate,20220617
+0132_dev_lge_rd_lgcom,DEV LGCOM,environment,dev,createdby,aaron.ko,createdate,20220617
+0133_dev_lge_rd_lmds,DEV LMDS,environment,dev,createdby,aaron.ko,createdate,20220617
+0140_dev_lge_rd_memberadmin,DEV Member Admin,environment,dev,createdby,aaron.ko,createdate,20220617

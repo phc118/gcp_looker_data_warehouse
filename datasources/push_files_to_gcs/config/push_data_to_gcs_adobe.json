@@ -1,0 +1,24 @@
+{
+    "id": "push_data_to_gcs",
+    "specversion": "1.0",
+    "title": "push_data_to_gcs",
+    "description": "poll FTP folder and push to GCS",
+    "type": "object",
+    "datasources": {
+        "adobe": "ftp"
+    },
+    "properties": {
+        "ETL_00_ARCHIVE_BUCKET_NAME": "lge-etl-00-etl-archive-dev",
+        "ETL_02_TRANSFORM_BUCKET_NAME": "lge-etl-02-transform-adobe-dev",
+        "ETL_03_LOAD_BUCKET_NAME": "lge-etl-03-load-adobe-dev",
+        "LOC_01_RAW_DATA_FOLDER": "/var/sftp/sftpuser/upload/",
+        "LOC_02_TRANSFORMED_DATA_FOLDER": "/var/sftp/sftpuser/upload/transform",
+        "GCS_01_RAW_DATA_FOLDER": "apisource/01_extracted_data/",
+        "GCS_02_TRANSFORMED_DATA_FOLDER": "NULL",
+        "LOC_GCS_PUSHED_FOLDER": "/var/sftp/sftpuser/upload/pushedtogcs",
+        "LOC_04_ARCHIVE_E_FOLDER": "/var/sftp/sftpuser/upload/archive",
+        "LOC_04_ARCHIVE_TR_FOLDER": "NULL"
+    },
+    "comment01": "just a comment section",
+    "comment02": "just a comment section"
+}

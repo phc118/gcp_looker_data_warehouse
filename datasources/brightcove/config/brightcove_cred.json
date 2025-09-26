@@ -1,0 +1,13 @@
+{
+  "id": "brightcove",
+  "specversion": "1.0",
+  "title": "brightcove",
+  "description": "credential files for brightcove",
+  "type": "credentials",
+  "account_id": "1665893145001",
+  "client_id": "GCP_BRIGHTCOVE_CLIENT_ID",
+  "client_secret": "GCP_BRIGHTCOVE_CLIENT_SECRET",
+  "project_id": "{GCP_PROJECT_ID}",
+  "secret_id": "Brightcove",
+  "access_token": "GCP_BRIGHTCOVE_TOKEN"
+}

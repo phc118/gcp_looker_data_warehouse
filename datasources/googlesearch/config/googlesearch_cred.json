@@ -1,0 +1,6 @@
+{
+  "client_secret": "GCP_GOOGLESEARCH_CLIENT_SECRET",
+  "credential": "GCP_GOOGLESEARCH_CREDENTIAL",
+  "project_id": "{GCP_PROJECT_ID}",
+  "secret_id": "Google Search Console"
+}

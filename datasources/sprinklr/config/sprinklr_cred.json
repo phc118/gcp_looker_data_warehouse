@@ -1,0 +1,15 @@
+{
+  "id": "sprinklr",
+  "specversion": "1.0",
+  "title": "sprinklr",
+  "description": "credential files for sprinklr",
+  "type": "credentials",
+  "account_id": "1665893145001",
+  "client_id": "GCP_SPRINKLR_CLIENT_ID",
+  "client_secret": "GCP_SPRINKLR_CLIENT_SECRET",
+  "project_id": "{GCP_PROJECT_ID}",
+  "secret_id": "Sprinklr",
+  "access_token": "GCP_SPRINKLR_ACCESS_TOKEN",
+  "refresh_token": "GCP_SPRINKLR_REFRESH_TOKEN",
+  "code": "GCP_SPRINKLR_CODE"
+}

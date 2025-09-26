@@ -1,0 +1,436 @@
+[
+  {
+    "job_name": "BootStrap_PARTNER_ACCOUNTS",
+    "file_name": "30_BootStrap_PARTNER_ACCOUNTS.json",
+    "call_method": "GET",
+    "end_point": "/api/v1/bootstrap/resources",
+    "content_type": "application/json"
+  },
+  {
+    "job_name": "BootStrap_PARTNER_ACCOUNT_GROUPS",
+    "file_name": "33_BootStrap_PARTNER_ACCOUNT_GROUPS.json",
+    "call_method": "GET",
+    "end_point": "/api/v1/bootstrap/resources",
+    "content_type": "application/json"
+  },
+  {
+    "job_name": "Followers",
+    "file_name": "11_Followers.json",
+    "call_method": "POST",
+    "end_point": "/api/v1/reports/query",
+    "content_type": "application/json"
+  },
+  {
+    "job_name": "Engagement_Reach_Paid_HA",
+    "file_name": "31_Engagement_Reach_Paid_HA.json",
+    "call_method": "POST",
+    "end_point": "/api/v1/reports/query",
+    "content_type": "application/json"
+  },
+  {
+    "job_name": "Engagement_Reach_Paid_HE",
+    "file_name": "31_Engagement_Reach_Paid_HE.json",
+    "call_method": "POST",
+    "end_point": "/api/v1/reports/query",
+    "content_type": "application/json"
+  },
+  {
+    "job_name": "Engagement_Reach_Paid_MC",
+    "file_name": "31_Engagement_Reach_Paid_MC.json",
+    "call_method": "POST",
+    "end_point": "/api/v1/reports/query",
+    "content_type": "application/json"
+  },
+  {
+    "job_name": "Engagement_Reach_Paid_Total",
+    "file_name": "31_Engagement_Reach_Paid_Total.json",
+    "call_method": "POST",
+    "end_point": "/api/v1/reports/query",
+    "content_type": "application/json"
+  },
+  {
+    "job_name": "Engagement_Reach_Posts_Paid_HA",
+    "file_name": "33_Engagement_Reach_Posts_Paid_HA.json",
+    "call_method": "POST",
+    "end_point": "/api/v1/reports/query",
+    "content_type": "application/json"
+  },
+  {
+    "job_name": "Engagement_Reach_Posts_Paid_HE",
+    "file_name": "33_Engagement_Reach_Posts_Paid_HE.json",
+    "call_method": "POST",
+    "end_point": "/api/v1/reports/query",
+    "content_type": "application/json"
+  },
+  {
+    "job_name": "Engagement_Reach_Posts_Paid_MC",
+    "file_name": "33_Engagement_Reach_Posts_Paid_MC.json",
+    "call_method": "POST",
+    "end_point": "/api/v1/reports/query",
+    "content_type": "application/json"
+  },
+  {
+    "job_name": "Engagement_Reach_Posts_Paid_Total",
+    "file_name": "33_Engagement_Reach_Posts_Paid_Total.json",
+    "call_method": "POST",
+    "end_point": "/api/v1/reports/query",
+    "content_type": "application/json"
+  },
+  {
+    "job_name": "Engagement_Reach_Organic_HA",
+    "file_name": "41_Engagement_Reach_Organic_HA.json",
+    "call_method": "POST",
+    "end_point": "/api/v1/reports/query",
+    "content_type": "application/json"
+  },
+  {
+    "job_name": "Engagement_Reach_Organic_HE",
+    "file_name": "41_Engagement_Reach_Organic_HE.json",
+    "call_method": "POST",
+    "end_point": "/api/v1/reports/query",
+    "content_type": "application/json"
+  },
+  {
+    "job_name": "Engagement_Reach_Organic_MC",
+    "file_name": "41_Engagement_Reach_Organic_MC.json",
+    "call_method": "POST",
+    "end_point": "/api/v1/reports/query",
+    "content_type": "application/json"
+  },
+  {
+    "job_name": "Engagement_Reach_Organic_Total",
+    "file_name": "41_Engagement_Reach_Organic_Total.json",
+    "call_method": "POST",
+    "end_point": "/api/v1/reports/query",
+    "content_type": "application/json"
+  },
+  {
+    "job_name": "Engagement_Reach_YouTuBe_Organic_HA",
+    "file_name": "42_Engagement_Reach_YouTuBe_Organic_HA.json",
+    "call_method": "POST",
+    "end_point": "/api/v1/reports/query",
+    "content_type": "application/json"
+  },
+  {
+    "job_name": "Engagement_Reach_YouTuBe_Organic_HE",
+    "file_name": "42_Engagement_Reach_YouTuBe_Organic_HE.json",
+    "call_method": "POST",
+    "end_point": "/api/v1/reports/query",
+    "content_type": "application/json"
+  },
+  {
+    "job_name": "Engagement_Reach_YouTuBe_Organic_MC",
+    "file_name": "42_Engagement_Reach_YouTuBe_Organic_MC.json",
+    "call_method": "POST",
+    "end_point": "/api/v1/reports/query",
+    "content_type": "application/json"
+  },
+  {
+    "job_name": "Engagement_Reach_YouTuBe_Organic_Total",
+    "file_name": "42_Engagement_Reach_YouTuBe_Organic_Total.json",
+    "call_method": "POST",
+    "end_point": "/api/v1/reports/query",
+    "content_type": "application/json"
+  },
+  {
+    "job_name": "Engagement_Reach_Posts_Organic_HA",
+    "file_name": "43_Engagement_Reach_Posts_Organic_HA.json",
+    "call_method": "POST",
+    "end_point": "/api/v1/reports/query",
+    "content_type": "application/json"
+  },
+  {
+    "job_name": "Engagement_Reach_Posts_Organic_HE",
+    "file_name": "43_Engagement_Reach_Posts_Organic_HE.json",
+    "call_method": "POST",
+    "end_point": "/api/v1/reports/query",
+    "content_type": "application/json"
+  },
+  {
+    "job_name": "Engagement_Reach_Posts_Organic_MC",
+    "file_name": "43_Engagement_Reach_Posts_Organic_MC.json",
+    "call_method": "POST",
+    "end_point": "/api/v1/reports/query",
+    "content_type": "application/json"
+  },
+  {
+    "job_name": "Engagement_Reach_Posts_Organic_Total",
+    "file_name": "43_Engagement_Reach_Posts_Organic_Total.json",
+    "call_method": "POST",
+    "end_point": "/api/v1/reports/query",
+    "content_type": "application/json"
+  },
+  {
+    "job_name": "US_Engagement_Reach_Paid_HA",
+    "file_name": "31_US_Engagement_Reach_Paid_HA.json",
+    "call_method": "POST",
+    "end_point": "/api/v1/reports/query",
+    "content_type": "application/json"
+  },
+  {
+    "job_name": "US_Engagement_Reach_Paid_HE",
+    "file_name": "31_US_Engagement_Reach_Paid_HE.json",
+    "call_method": "POST",
+    "end_point": "/api/v1/reports/query",
+    "content_type": "application/json"
+  },
+  {
+    "job_name": "US_Engagement_Reach_Paid_MC",
+    "file_name": "31_US_Engagement_Reach_Paid_MC.json",
+    "call_method": "POST",
+    "end_point": "/api/v1/reports/query",
+    "content_type": "application/json"
+  },
+  {
+    "job_name": "US_Engagement_Reach_Paid_Total",
+    "file_name": "31_US_Engagement_Reach_Paid_Total.json",
+    "call_method": "POST",
+    "end_point": "/api/v1/reports/query",
+    "content_type": "application/json"
+  },
+  {
+    "job_name": "US_Engagement_Reach_Posts_Paid_HA",
+    "file_name": "33_US_Engagement_Reach_Posts_Paid_HA.json",
+    "call_method": "POST",
+    "end_point": "/api/v1/reports/query",
+    "content_type": "application/json"
+  },
+  {
+    "job_name": "US_Engagement_Reach_Posts_Paid_HE",
+    "file_name": "33_US_Engagement_Reach_Posts_Paid_HE.json",
+    "call_method": "POST",
+    "end_point": "/api/v1/reports/query",
+    "content_type": "application/json"
+  },
+  {
+    "job_name": "US_Engagement_Reach_Posts_Paid_MC",
+    "file_name": "33_US_Engagement_Reach_Posts_Paid_MC.json",
+    "call_method": "POST",
+    "end_point": "/api/v1/reports/query",
+    "content_type": "application/json"
+  },
+  {
+    "job_name": "US_Engagement_Reach_Posts_Paid_Total",
+    "file_name": "33_US_Engagement_Reach_Posts_Paid_Total.json",
+    "call_method": "POST",
+    "end_point": "/api/v1/reports/query",
+    "content_type": "application/json"
+  },
+  {
+    "job_name": "US_Engagement_Reach_Organic_HA",
+    "file_name": "41_US_Engagement_Reach_Organic_HA.json",
+    "call_method": "POST",
+    "end_point": "/api/v1/reports/query",
+    "content_type": "application/json"
+  },
+  {
+    "job_name": "US_Engagement_Reach_Organic_HE",
+    "file_name": "41_US_Engagement_Reach_Organic_HE.json",
+    "call_method": "POST",
+    "end_point": "/api/v1/reports/query",
+    "content_type": "application/json"
+  },
+  {
+    "job_name": "US_Engagement_Reach_Organic_MC",
+    "file_name": "41_US_Engagement_Reach_Organic_MC.json",
+    "call_method": "POST",
+    "end_point": "/api/v1/reports/query",
+    "content_type": "application/json"
+  },
+  {
+    "job_name": "US_Engagement_Reach_Organic_Total",
+    "file_name": "41_US_Engagement_Reach_Organic_Total.json",
+    "call_method": "POST",
+    "end_point": "/api/v1/reports/query",
+    "content_type": "application/json"
+  },
+  {
+    "job_name": "US_Engagement_Reach_YouTuBe_Organic_HA",
+    "file_name": "42_US_Engagement_Reach_YouTuBe_Organic_HA.json",
+    "call_method": "POST",
+    "end_point": "/api/v1/reports/query",
+    "content_type": "application/json"
+  },
+  {
+    "job_name": "US_Engagement_Reach_YouTuBe_Organic_HE",
+    "file_name": "42_US_Engagement_Reach_YouTuBe_Organic_HE.json",
+    "call_method": "POST",
+    "end_point": "/api/v1/reports/query",
+    "content_type": "application/json"
+  },
+  {
+    "job_name": "US_Engagement_Reach_YouTuBe_Organic_MC",
+    "file_name": "42_US_Engagement_Reach_YouTuBe_Organic_MC.json",
+    "call_method": "POST",
+    "end_point": "/api/v1/reports/query",
+    "content_type": "application/json"
+  },
+  {
+    "job_name": "US_Engagement_Reach_YouTuBe_Organic_Total",
+    "file_name": "42_US_Engagement_Reach_YouTuBe_Organic_Total.json",
+    "call_method": "POST",
+    "end_point": "/api/v1/reports/query",
+    "content_type": "application/json"
+  },
+  {
+    "job_name": "US_Engagement_Reach_Posts_Organic_HA",
+    "file_name": "43_US_Engagement_Reach_Posts_Organic_HA.json",
+    "call_method": "POST",
+    "end_point": "/api/v1/reports/query",
+    "content_type": "application/json"
+  },
+  {
+    "job_name": "US_Engagement_Reach_Posts_Organic_HE",
+    "file_name": "43_US_Engagement_Reach_Posts_Organic_HE.json",
+    "call_method": "POST",
+    "end_point": "/api/v1/reports/query",
+    "content_type": "application/json"
+  },
+  {
+    "job_name": "US_Engagement_Reach_Posts_Organic_MC",
+    "file_name": "43_US_Engagement_Reach_Posts_Organic_MC.json",
+    "call_method": "POST",
+    "end_point": "/api/v1/reports/query",
+    "content_type": "application/json"
+  },
+  {
+    "job_name": "US_Engagement_Reach_Posts_Organic_Total",
+    "file_name": "43_US_Engagement_Reach_Posts_Organic_Total.json",
+    "call_method": "POST",
+    "end_point": "/api/v1/reports/query",
+    "content_type": "application/json"
+  },
+  {
+    "job_name": "Engagement_Core_BRAND",
+    "file_name": "44_Engagement_Core_BRAND.json",
+    "call_method": "POST",
+    "end_point": "/api/v1/reports/query",
+    "content_type": "application/json"
+  },
+  {
+    "job_name": "Engagement_Core_HA",
+    "file_name": "44_Engagement_Core_HA.json",
+    "call_method": "POST",
+    "end_point": "/api/v1/reports/query",
+    "content_type": "application/json"
+  },
+  {
+    "job_name": "Engagement_Core_HE",
+    "file_name": "44_Engagement_Core_HE.json",
+    "call_method": "POST",
+    "end_point": "/api/v1/reports/query",
+    "content_type": "application/json"
+  },
+  {
+    "job_name": "Engagement_Core",
+    "file_name": "44_Engagement_Core_MC.json",
+    "call_method": "POST",
+    "end_point": "/api/v1/reports/query",
+    "content_type": "application/json"
+  },
+  {
+    "job_name": "US_Engagement_Core_HA",
+    "file_name": "44_US_Engagement_Core_HA.json",
+    "call_method": "POST",
+    "end_point": "/api/v1/reports/query",
+    "content_type": "application/json"
+  },
+  {
+    "job_name": "US_Engagement_Core_HE",
+    "file_name": "44_US_Engagement_Core_HE.json",
+    "call_method": "POST",
+    "end_point": "/api/v1/reports/query",
+    "content_type": "application/json"
+  },
+  {
+    "job_name": "US_Engagement_Core_MC",
+    "file_name": "44_US_Engagement_Core_MC.json",
+    "call_method": "POST",
+    "end_point": "/api/v1/reports/query",
+    "content_type": "application/json"
+  },
+  {
+    "job_name": "Engagement_Core_Posts_BRAND",
+    "file_name": "45_Engagement_Core_Posts_BRAND.json",
+    "call_method": "POST",
+    "end_point": "/api/v1/reports/query",
+    "content_type": "application/json"
+  },
+  {
+    "job_name": "Engagement_Core_Posts_HA",
+    "file_name": "45_Engagement_Core_Posts_HA.json",
+    "call_method": "POST",
+    "end_point": "/api/v1/reports/query",
+    "content_type": "application/json"
+  },
+  {
+    "job_name": "Engagement_Core_Posts_HE",
+    "file_name": "45_Engagement_Core_Posts_HE.json",
+    "call_method": "POST",
+    "end_point": "/api/v1/reports/query",
+    "content_type": "application/json"
+  },
+  {
+    "job_name": "Engagement_Core_Posts_MC",
+    "file_name": "45_Engagement_Core_Posts_MC.json",
+    "call_method": "POST",
+    "end_point": "/api/v1/reports/query",
+    "content_type": "application/json"
+  },
+  {
+    "job_name": "US_Engagement_Core_Posts_HA",
+    "file_name": "45_US_Engagement_Core_Posts_HA.json",
+    "call_method": "POST",
+    "end_point": "/api/v1/reports/query",
+    "content_type": "application/json"
+  },
+  {
+    "job_name": "US_Engagement_Core_Posts_HE",
+    "file_name": "45_US_Engagement_Core_Posts_HE.json",
+    "call_method": "POST",
+    "end_point": "/api/v1/reports/query",
+    "content_type": "application/json"
+  },
+  {
+    "job_name": "US_Engagement_Core_Posts_MC",
+    "file_name": "45_US_Engagement_Core_Posts_MC.json",
+    "call_method": "POST",
+    "end_point": "/api/v1/reports/query",
+    "content_type": "application/json"
+  },
+  {
+    "job_name": "Product_Mentions_By_Product_Sentiment",
+    "file_name": "47_Product_Mentions_By_Product_Sentiment.json",
+    "call_method": "POST",
+    "end_point": "/api/v1/reports/query",
+    "content_type": "application/json"
+  },
+  {
+    "job_name": "Product_Mentions_By_Product_Sentiment_Only_Social_Mentions",
+    "file_name": "48_Product_Mentions_By_Product_Sentiment_Only_Social_Mentions.json",
+    "call_method": "POST",
+    "end_point": "/api/v1/reports/query",
+    "content_type": "application/json"
+  },
+  {
+    "job_name": "Product_Mentions_By_Product_Sentiment_Only_Reviews",
+    "file_name": "49_Product_Mentions_By_Product_Sentiment_Only_Reviews.json",
+    "call_method": "POST",
+    "end_point": "/api/v1/reports/query",
+    "content_type": "application/json"
+  },
+  {
+    "job_name": "Trend",
+    "file_name": "50_Trend.json",
+    "call_method": "POST",
+    "end_point": "/api/v1/reports/query",
+    "content_type": "application/json"
+  },
+  {
+    "job_name": "Top_Words",
+    "file_name": "46_Top_Words.json",
+    "call_method": "POST",
+    "end_point": "/api/v1/reports/query",
+    "content_type": "application/json"
+  }
+]

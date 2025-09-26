@@ -1,0 +1,602 @@
+[
+  {
+    "resource": "brightCove",
+    "country_name": "USA",
+    "subsidiary": "LGEUS",
+    "domain_code": "us",
+    "timezone": "GMT-5",
+    "account_name": 1665893145001
+  },
+  {
+    "resource": "brightCove",
+    "country_name": "Canada",
+    "subsidiary": "LGECI",
+    "domain_code": "ca_en",
+    "timezone": "GMT-4",
+    "account_name": 1697700422001
+  },
+  {
+    "resource": "brightCove",
+    "country_name": "Canada",
+    "subsidiary": "LGECI",
+    "domain_code": "ca_fr",
+    "timezone": "GMT-4",
+    "account_name": 1697700423001
+  },
+  {
+    "resource": "brightCove",
+    "country_name": "Germany",
+    "subsidiary": "LGEDG",
+    "domain_code": "de",
+    "timezone": "GMT-1",
+    "account_name": 1690282274001
+  },
+  {
+    "resource": "brightCove",
+    "country_name": "Switzerland",
+    "subsidiary": "LGEAG",
+    "domain_code": "ch_de",
+    "timezone": "GMT-1",
+    "account_name": 1846191946001
+  },
+  {
+    "resource": "brightCove",
+    "country_name": "Switzerland",
+    "subsidiary": "LGEAG",
+    "domain_code": "ch_fr",
+    "timezone": "GMT-1",
+    "account_name": 1846191945001
+  },
+  {
+    "resource": "brightCove",
+    "country_name": "Austria",
+    "subsidiary": "LGEAG",
+    "domain_code": "at",
+    "timezone": "GMT-1",
+    "account_name": 1845991525001
+  },
+  {
+    "resource": "brightCove",
+    "country_name": "Netherlands",
+    "subsidiary": "LGEBN",
+    "domain_code": "nl",
+    "timezone": "GMT+2",
+    "account_name": 1845991530001
+  },
+  {
+    "resource": "brightCove",
+    "country_name": "Belgium",
+    "subsidiary": "LGEBN",
+    "domain_code": "be_fr",
+    "timezone": "GMT-1",
+    "account_name": 1846191938001
+  },
+  {
+    "resource": "brightCove",
+    "country_name": "United Kingdom",
+    "subsidiary": "LGEUK",
+    "domain_code": "uk",
+    "timezone": "GMT-3",
+    "account_name": 1432358930001
+  },
+  {
+    "resource": "brightCove",
+    "country_name": "Sweden",
+    "subsidiary": "LGESW",
+    "domain_code": "se",
+    "timezone": "GMT-7",
+    "account_name": 1845991531001
+  },
+  {
+    "resource": "brightCove",
+    "country_name": "Norway",
+    "subsidiary": "LGESW",
+    "domain_code": "no",
+    "timezone": "GMT+0",
+    "account_name": 1846191942001
+  },
+  {
+    "resource": "brightCove",
+    "country_name": "Denmark",
+    "subsidiary": "LGESW",
+    "domain_code": "dk",
+    "timezone": "GMT-2",
+    "account_name": 1845991538001
+  },
+  {
+    "resource": "brightCove",
+    "country_name": "Finland",
+    "subsidiary": "LGESW",
+    "domain_code": "fi",
+    "timezone": "GMT+1",
+    "account_name": 1846191934001
+  },
+  {
+    "resource": "brightCove",
+    "country_name": "Spain",
+    "subsidiary": "LGEES",
+    "domain_code": "es",
+    "timezone": "GMT-2",
+    "account_name": 1690282275001
+  },
+  {
+    "resource": "brightCove",
+    "country_name": "Portugal",
+    "subsidiary": "LGEPT",
+    "domain_code": "pt",
+    "timezone": "GMT-3",
+    "account_name": 1846191935001
+  },
+  {
+    "resource": "brightCove",
+    "country_name": "France",
+    "subsidiary": "LGEFS",
+    "domain_code": "fr",
+    "timezone": "GMT-7",
+    "account_name": 1690282276001
+  },
+  {
+    "resource": "brightCove",
+    "country_name": "Italy",
+    "subsidiary": "LGEIS",
+    "domain_code": "it",
+    "timezone": "GMT-7",
+    "account_name": 1690282278001
+  },
+  {
+    "resource": "brightCove",
+    "country_name": "Greece",
+    "subsidiary": "LGEHS",
+    "domain_code": "gr",
+    "timezone": "GMT-5",
+    "account_name": 1845991522001
+  },
+  {
+    "resource": "brightCove",
+    "country_name": "Poland",
+    "subsidiary": "LGEPL",
+    "domain_code": "pl",
+    "timezone": "GMT-5",
+    "account_name": 1695959173001
+  },
+  {
+    "resource": "brightCove",
+    "country_name": "Czech Republic",
+    "subsidiary": "LGECZ",
+    "domain_code": "cz",
+    "timezone": "GMT-1",
+    "account_name": 1845991534001
+  },
+  {
+    "resource": "brightCove",
+    "country_name": "Slovakia",
+    "subsidiary": "LGECE",
+    "domain_code": "sk",
+    "timezone": "GMT+0",
+    "account_name": 1846191944001
+  },
+  {
+    "resource": "brightCove",
+    "country_name": "Latvia",
+    "subsidiary": "LGELA",
+    "domain_code": "lv",
+    "timezone": "GMT-4",
+    "account_name": 1846191930001
+  },
+  {
+    "resource": "brightCove",
+    "country_name": "Lithuania",
+    "subsidiary": "LGECE",
+    "domain_code": "lt",
+    "timezone": "GMT-2",
+    "account_name": 1845991527001
+  },
+  {
+    "resource": "brightCove",
+    "country_name": "Estonia",
+    "subsidiary": "LGECE",
+    "domain_code": "ee",
+    "timezone": "GMT+1",
+    "account_name": 1846191941001
+  },
+  {
+    "resource": "brightCove",
+    "country_name": "Hungary",
+    "subsidiary": "LGEMK",
+    "domain_code": "hu",
+    "timezone": "GMT+1",
+    "account_name": 1845991529001
+  },
+  {
+    "resource": "brightCove",
+    "country_name": "Bulgaria",
+    "subsidiary": "LGECE",
+    "domain_code": "bg",
+    "timezone": "GMT+1",
+    "account_name": 1846191932001
+  },
+  {
+    "resource": "brightCove",
+    "country_name": "Croatia",
+    "subsidiary": "LGECE",
+    "domain_code": "hr",
+    "timezone": "GMT-6",
+    "account_name": 1845991536001
+  },
+  {
+    "resource": "brightCove",
+    "country_name": "Serbia",
+    "subsidiary": "LGECE",
+    "domain_code": "rs",
+    "timezone": "GMT+2",
+    "account_name": 1846191943001
+  },
+  {
+    "resource": "brightCove",
+    "country_name": "Romania",
+    "subsidiary": "LGERO",
+    "domain_code": "ro",
+    "timezone": "GMT-3",
+    "account_name": 1845991533001
+  },
+  {
+    "resource": "brightCove",
+    "country_name": "Brazil",
+    "subsidiary": "LGEBR",
+    "domain_code": "br",
+    "timezone": "GMT-2",
+    "account_name": 1697700435001
+  },
+  {
+    "resource": "brightCove",
+    "country_name": "Mexico",
+    "subsidiary": "LGEMS",
+    "domain_code": "mx",
+    "timezone": "GMT+0",
+    "account_name": 1697700434001
+  },
+  {
+    "resource": "brightCove",
+    "country_name": "Panama",
+    "subsidiary": "LGEPS",
+    "domain_code": "pa",
+    "timezone": "GMT-5",
+    "account_name": 1845991526001
+  },
+  {
+    "resource": "brightCove",
+    "country_name": "Panama",
+    "subsidiary": "LGEPS",
+    "domain_code": "pa_en",
+    "timezone": "GMT-4",
+    "account_name": 2069665230001
+  },
+  {
+    "resource": "brightCove",
+    "country_name": "Ecuador",
+    "subsidiary": "LGEPS",
+    "domain_code": "ec",
+    "timezone": "GMT+1",
+    "account_name": 2805099806001
+  },
+  {
+    "resource": "brightCove",
+    "country_name": "Colombia",
+    "subsidiary": "LGECB",
+    "domain_code": "co",
+    "timezone": "GMT-3",
+    "account_name": 1695959095001
+  },
+  {
+    "resource": "brightCove",
+    "country_name": "Chile",
+    "subsidiary": "LGECL",
+    "domain_code": "cl",
+    "timezone": "GMT-4",
+    "account_name": 1697700416001
+  },
+  {
+    "resource": "brightCove",
+    "country_name": "Peru",
+    "subsidiary": "LGEPR",
+    "domain_code": "pe",
+    "timezone": "GMT-4",
+    "account_name": 1697700417001
+  },
+  {
+    "resource": "brightCove",
+    "country_name": "Argentina",
+    "subsidiary": "LGEAR",
+    "domain_code": "ar",
+    "timezone": "GMT-3",
+    "account_name": 1697700415001
+  },
+  {
+    "resource": "brightCove",
+    "country_name": "United Arab Emirates",
+    "subsidiary": "LGEGF",
+    "domain_code": "ae",
+    "timezone": "GMT-6",
+    "account_name": 1695959174001
+  },
+  {
+    "resource": "brightCove",
+    "country_name": "United Arab Emirates",
+    "subsidiary": "LGEGF",
+    "domain_code": "ae_ar",
+    "timezone": "GMT-6",
+    "account_name": 2069665231001
+  },
+  {
+    "resource": "brightCove",
+    "country_name": "Saudi Arabia",
+    "subsidiary": "LGESB",
+    "domain_code": "sa_en",
+    "timezone": "GMT+3",
+    "account_name": 4850594346001
+  },
+  {
+    "resource": "brightCove",
+    "country_name": "Saudi Arabia",
+    "subsidiary": "LGESB",
+    "domain_code": "sa",
+    "timezone": "GMT+3",
+    "account_name": 1846191940001
+  },
+  {
+    "resource": "brightCove",
+    "country_name": "Turkey",
+    "subsidiary": "LGETK",
+    "domain_code": "tr",
+    "timezone": "GMT+3",
+    "account_name": 1686375404001
+  },
+  {
+    "resource": "brightCove",
+    "country_name": "Levant",
+    "subsidiary": "LGELF",
+    "domain_code": "levant_en",
+    "timezone": "GMT+1",
+    "account_name": 1846191948001
+  },
+  {
+    "resource": "brightCove",
+    "country_name": "Levant",
+    "subsidiary": "LGELF",
+    "domain_code": "levant_ar",
+    "timezone": "GMT-6",
+    "account_name": 1846191947001
+  },
+  {
+    "resource": "brightCove",
+    "country_name": "Israel",
+    "subsidiary": "LGEYK",
+    "domain_code": "il",
+    "timezone": "GMT+3",
+    "account_name": 1697700426001
+  },
+  {
+    "resource": "brightCove",
+    "country_name": "Iran",
+    "subsidiary": "LGEIR",
+    "domain_code": "ir",
+    "timezone": "GMT-5",
+    "account_name": 1697700419001
+  },
+  {
+    "resource": "brightCove",
+    "country_name": "Egypt",
+    "subsidiary": "LGEEG",
+    "domain_code": "eg_en",
+    "timezone": "GMT-2",
+    "account_name": 1845991540001
+  },
+  {
+    "resource": "brightCove",
+    "country_name": "Egypt",
+    "subsidiary": "LGEEG",
+    "domain_code": "eg_ar",
+    "timezone": "GMT+1",
+    "account_name": 1845991541001
+  },
+  {
+    "resource": "brightCove",
+    "country_name": "Tunisia",
+    "subsidiary": "LGETU",
+    "domain_code": "tn",
+    "timezone": "GMT+0",
+    "account_name": 1845991532001
+  },
+  {
+    "resource": "brightCove",
+    "country_name": "Morocco",
+    "subsidiary": "LGEMC",
+    "domain_code": "ma",
+    "timezone": "GMT-7",
+    "account_name": 1845991521001
+  },
+  {
+    "resource": "brightCove",
+    "country_name": "Algeria",
+    "subsidiary": "LGEAS",
+    "domain_code": "dz",
+    "timezone": "GMT+3",
+    "account_name": 1845991528001
+  },
+  {
+    "resource": "brightCove",
+    "country_name": "South Africa",
+    "subsidiary": "LGESA",
+    "domain_code": "za",
+    "timezone": "GMT+2",
+    "account_name": 1697700425001
+  },
+  {
+    "resource": "brightCove",
+    "country_name": "Nigeria",
+    "subsidiary": "LGEAF",
+    "domain_code": "africa",
+    "timezone": "GMT-1",
+    "account_name": 1845991500001
+  },
+  {
+    "resource": "brightCove",
+    "country_name": "Kenya",
+    "subsidiary": "LGEEF",
+    "domain_code": "eastafrica",
+    "timezone": "GMT-3",
+    "account_name": 2805099807001
+  },
+  {
+    "resource": "brightCove",
+    "country_name": "Australia",
+    "subsidiary": "LGEAP",
+    "domain_code": "au",
+    "timezone": "GMT-5",
+    "account_name": 1690282273001
+  },
+  {
+    "resource": "brightCove",
+    "country_name": "New Zealand",
+    "subsidiary": "LGEAP",
+    "domain_code": "nz",
+    "timezone": "GMT+0",
+    "account_name": 1690282279001
+  },
+  {
+    "resource": "brightCove",
+    "country_name": "Indonesia",
+    "subsidiary": "LGEIN",
+    "domain_code": "id",
+    "timezone": "GMT-6",
+    "account_name": 1690282277001
+  },
+  {
+    "resource": "brightCove",
+    "country_name": "Malaysia",
+    "subsidiary": "LGEML",
+    "domain_code": "my",
+    "timezone": "GMT+0",
+    "account_name": 1695959090001
+  },
+  {
+    "resource": "brightCove",
+    "country_name": "Philippines",
+    "subsidiary": "LGEPH",
+    "domain_code": "ph",
+    "timezone": "GMT-3",
+    "account_name": 1695959171001
+  },
+  {
+    "resource": "brightCove",
+    "country_name": "Singapore",
+    "subsidiary": "LGESL",
+    "domain_code": "sg",
+    "timezone": "GMT+0",
+    "account_name": 1695959172001
+  },
+  {
+    "resource": "brightCove",
+    "country_name": "Sri Lanka",
+    "subsidiary": "LGESL",
+    "domain_code": "lk",
+    "timezone": "GMT+2",
+    "account_name": 3948005078001
+  },
+  {
+    "resource": "brightCove",
+    "country_name": "Thailand",
+    "subsidiary": "LGETH",
+    "domain_code": "th",
+    "timezone": "GMT-6",
+    "account_name": 1697700429001
+  },
+  {
+    "resource": "brightCove",
+    "country_name": "Vietnam",
+    "subsidiary": "LGEVN",
+    "domain_code": "vn",
+    "timezone": "GMT-7",
+    "account_name": 1697700430001
+  },
+  {
+    "resource": "brightCove",
+    "country_name": "Taiwan",
+    "subsidiary": "LGETT",
+    "domain_code": "tw",
+    "timezone": "GMT-7",
+    "account_name": 1697700433001
+  },
+  {
+    "resource": "brightCove",
+    "country_name": "India",
+    "subsidiary": "LGEIL",
+    "domain_code": "in",
+    "timezone": "GMT-2",
+    "account_name": 1697700427001
+  },
+  {
+    "resource": "brightCove",
+    "country_name": "Russia",
+    "subsidiary": "LGERA",
+    "domain_code": "ru",
+    "timezone": "GMT-6",
+    "account_name": 1697700418001
+  },
+  {
+    "resource": "brightCove",
+    "country_name": "Ukraine",
+    "subsidiary": "LGEUR",
+    "domain_code": "ua",
+    "timezone": "GMT+2",
+    "account_name": 1845991543001
+  },
+  {
+    "resource": "brightCove",
+    "country_name": "Kazakhstan",
+    "subsidiary": "LGEKZ",
+    "domain_code": "kz",
+    "timezone": "GMT+3",
+    "account_name": 1845991542001
+  },
+  {
+    "resource": "brightCove",
+    "country_name": "China",
+    "subsidiary": "LGECH",
+    "domain_code": "cn",
+    "timezone": "GMT-7",
+    "account_name": 1697700432001
+  },
+  {
+    "resource": "brightCove",
+    "country_name": "Hongkong",
+    "subsidiary": "LGEHK",
+    "domain_code": "hk_en",
+    "timezone": "GMT-2",
+    "account_name": 1846191936001
+  },
+  {
+    "resource": "brightCove",
+    "country_name": "Hongkong",
+    "subsidiary": "LGEHK",
+    "domain_code": "hk",
+    "timezone": "GMT-2",
+    "account_name": 1846191937001
+  },
+  {
+    "resource": "brightCove",
+    "country_name": "Japan",
+    "subsidiary": "LGEJP",
+    "domain_code": "jp",
+    "timezone": "GMT+3",
+    "account_name": 1697700428001
+  },
+  {
+    "resource": "brightCove",
+    "country_name": "South Korea",
+    "subsidiary": "LGEHQ",
+    "domain_code": "global",
+    "timezone": "GMT+9",
+    "account_name": 3695997546001
+  }
+]

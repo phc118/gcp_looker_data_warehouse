@@ -1,0 +1,16 @@
+{
+    "bq-view-to-table-01": {
+        "name": "BQ Cross Project - Query View and Write to Table",
+        "comment": "NOT USING BQ Transfer Service.  Query a view in Project A and write to tables in Project B",
+        "schedule_options": "every 24 hours",
+        "overwrite_destination_table": true,
+        "source": {
+            "source_project_id": "pj-lge-edl",
+            "source_dataset_id": "OB_00059"
+        },
+        "destination": {
+            "dest_project_id": "pj-lge-c-dashboard-{GCP_ENV}",
+            "dest_dataset_id": "0150_{GCP_ENV}_lge_rd_OB_00059"
+        }
+    }
+}

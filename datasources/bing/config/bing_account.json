@@ -1,0 +1,520 @@
+[
+    {
+      "resource": "bing",
+      "country_name": "USA",
+      "domain_full_name": "http://www.lg.com/us",
+      "domain_code": "us",
+      "timezone": "GMT-5"
+    },
+    {
+      "resource": "bing",
+      "country_name": "Canada",
+      "domain_full_name": "http://www.lg.com/ca_en",
+      "domain_code": "ca_en",
+      "timezone": "NULL"
+    },
+    {
+      "resource": "bing",
+      "country_name": "Canada",
+      "domain_full_name": "http://www.lg.com/ca_fr",
+      "domain_code": "ca_fr",
+      "timezone": "NULL"
+    },
+    {
+      "resource": "bing",
+      "country_name": "Germany",
+      "domain_full_name": "http://www.lg.com/de",
+      "domain_code": "de",
+      "timezone": "NULL"
+    },
+    {
+      "resource": "bing",
+      "country_name": "Switzerland",
+      "domain_full_name": "http://www.lg.com/ch_de",
+      "domain_code": "ch_de",
+      "timezone": "NULL"
+    },
+    {
+      "resource": "bing",
+      "country_name": "Switzerland",
+      "domain_full_name": "http://www.lg.com/ch_fr",
+      "domain_code": "ch_fr",
+      "timezone": "NULL"
+    },
+    {
+      "resource": "bing",
+      "country_name": "Austria",
+      "domain_full_name": "http://www.lg.com/at",
+      "domain_code": "at",
+      "timezone": "NULL"
+    },
+    {
+      "resource": "bing",
+      "country_name": "Netherlands",
+      "domain_full_name": "http://www.lg.com/nl",
+      "domain_code": "nl",
+      "timezone": "NULL"
+    },
+    {
+      "resource": "bing",
+      "country_name": "Belgium",
+      "domain_full_name": "http://www.lg.com/be_fr",
+      "domain_code": "be_fr",
+      "timezone": "NULL"
+    },
+    {
+      "resource": "bing",
+      "country_name": "UK",
+      "domain_full_name": "http://www.lg.com/uk",
+      "domain_code": "uk",
+      "timezone": "GMT-3"
+    },
+    {
+      "resource": "bing",
+      "country_name": "Sweden",
+      "domain_full_name": "http://www.lg.com/se",
+      "domain_code": "se",
+      "timezone": "NULL"
+    },
+    {
+      "resource": "bing",
+      "country_name": "Norway",
+      "domain_full_name": "http://www.lg.com/no",
+      "domain_code": "no",
+      "timezone": "NULL"
+    },
+    {
+      "resource": "bing",
+      "country_name": "Denmark",
+      "domain_full_name": "http://www.lg.com/dk",
+      "domain_code": "dk",
+      "timezone": "NULL"
+    },
+    {
+      "resource": "bing",
+      "country_name": "Finland",
+      "domain_full_name": "http://www.lg.com/fi",
+      "domain_code": "fi",
+      "timezone": "NULL"
+    },
+    {
+      "resource": "bing",
+      "country_name": "Spain",
+      "domain_full_name": "http://www.lg.com/es",
+      "domain_code": "es",
+      "timezone": "GMT-2"
+    },
+    {
+      "resource": "bing",
+      "country_name": "Portugal",
+      "domain_full_name": "http://www.lg.com/pt",
+      "domain_code": "pt",
+      "timezone": "GMT-3"
+    },
+    {
+      "resource": "bing",
+      "country_name": "France",
+      "domain_full_name": "http://www.lg.com/fr",
+      "domain_code": "fr",
+      "timezone": "NULL"
+    },
+    {
+      "resource": "bing",
+      "country_name": "Italy",
+      "domain_full_name": "http://www.lg.com/it",
+      "domain_code": "it",
+      "timezone": "NULL"
+    },
+    {
+      "resource": "bing",
+      "country_name": "Greece",
+      "domain_full_name": "http://www.lg.com/gr",
+      "domain_code": "gr",
+      "timezone": "NULL"
+    },
+    {
+      "resource": "bing",
+      "country_name": "Poland",
+      "domain_full_name": "http://www.lg.com/pl",
+      "domain_code": "pl",
+      "timezone": "GMT-3"
+    },
+    {
+      "resource": "bing",
+      "country_name": "Czech",
+      "domain_full_name": "http://www.lg.com/cz",
+      "domain_code": "cz",
+      "timezone": "NULL"
+    },
+    {
+      "resource": "bing",
+      "country_name": "Slovakia",
+      "domain_full_name": "http://www.lg.com/sk",
+      "domain_code": "sk",
+      "timezone": "NULL"
+    },
+    {
+      "resource": "bing",
+      "country_name": "Latvia",
+      "domain_full_name": "http://www.lg.com/lv",
+      "domain_code": "lv",
+      "timezone": "NULL"
+    },
+    {
+      "resource": "bing",
+      "country_name": "Lithuania",
+      "domain_full_name": "http://www.lg.com/lt",
+      "domain_code": "lt",
+      "timezone": "NULL"
+    },
+    {
+      "resource": "bing",
+      "country_name": "Estonia",
+      "domain_full_name": "http://www.lg.com/ee",
+      "domain_code": "ee",
+      "timezone": "NULL"
+    },
+    {
+      "resource": "bing",
+      "country_name": "Hungary",
+      "domain_full_name": "http://www.lg.com/hu",
+      "domain_code": "hu",
+      "timezone": "NULL"
+    },
+    {
+      "resource": "bing",
+      "country_name": "Bulgaria",
+      "domain_full_name": "http://www.lg.com/bg",
+      "domain_code": "bg",
+      "timezone": "NULL"
+    },
+    {
+      "resource": "bing",
+      "country_name": "Croatia",
+      "domain_full_name": "http://www.lg.com/hr",
+      "domain_code": "hr",
+      "timezone": "NULL"
+    },
+    {
+      "resource": "bing",
+      "country_name": "Serbia",
+      "domain_full_name": "http://www.lg.com/rs",
+      "domain_code": "rs",
+      "timezone": "NULL"
+    },
+    {
+      "resource": "bing",
+      "country_name": "Romania",
+      "domain_full_name": "http://www.lg.com/ro",
+      "domain_code": "ro",
+      "timezone": "GMT+2"
+    },
+    {
+      "resource": "bing",
+      "country_name": "Brazil",
+      "domain_full_name": "http://www.lg.com/br",
+      "domain_code": "br",
+      "timezone": "NULL"
+    },
+    {
+      "resource": "bing",
+      "country_name": "Mexico",
+      "domain_full_name": "http://www.lg.com/mx",
+      "domain_code": "mx",
+      "timezone": "NULL"
+    },
+    {
+      "resource": "bing",
+      "country_name": "Panama",
+      "domain_full_name": "http://www.lg.com/pa",
+      "domain_code": "pa",
+      "timezone": "NULL"
+    },
+    {
+      "resource": "bing",
+      "country_name": "Panama",
+      "domain_full_name": "http://www.lg.com/pa_en",
+      "domain_code": "pa_en",
+      "timezone": "NULL"
+    },
+    {
+      "resource": "bing",
+      "country_name": "Ecuador",
+      "domain_full_name": "http://www.lg.com/ec",
+      "domain_code": "ec",
+      "timezone": "NULL"
+    },
+    {
+      "resource": "bing",
+      "country_name": "Colombia",
+      "domain_full_name": "http://www.lg.com/co",
+      "domain_code": "co",
+      "timezone": "NULL"
+    },
+    {
+      "resource": "bing",
+      "country_name": "Chile",
+      "domain_full_name": "http://www.lg.com/cl",
+      "domain_code": "cl",
+      "timezone": "GMT-4"
+    },
+    {
+      "resource": "bing",
+      "country_name": "Peru",
+      "domain_full_name": "http://www.lg.com/pe",
+      "domain_code": "pe",
+      "timezone": "NULL"
+    },
+    {
+      "resource": "bing",
+      "country_name": "Argentina",
+      "domain_full_name": "http://www.lg.com/ar",
+      "domain_code": "ar",
+      "timezone": "NULL"
+    },
+    {
+      "resource": "bing",
+      "country_name": "UAE",
+      "domain_full_name": "http://www.lg.com/ae",
+      "domain_code": "ae",
+      "timezone": "NULL"
+    },
+    {
+      "resource": "bing",
+      "country_name": "UAE",
+      "domain_full_name": "http://www.lg.com/ae_ar",
+      "domain_code": "ae_ar",
+      "timezone": "NULL"
+    },
+    {
+      "resource": "bing",
+      "country_name": "SaudiArabia",
+      "domain_full_name": "http://www.lg.com/sa_en",
+      "domain_code": "sa_en",
+      "timezone": "NULL"
+    },
+    {
+      "resource": "bing",
+      "country_name": "SaudiArabia",
+      "domain_full_name": "http://www.lg.com/sa",
+      "domain_code": "sa",
+      "timezone": "NULL"
+    },
+    {
+      "resource": "bing",
+      "country_name": "Turkey",
+      "domain_full_name": "http://www.lg.com/tr",
+      "domain_code": "tr",
+      "timezone": "NULL"
+    },
+    {
+      "resource": "bing",
+      "country_name": "Levant",
+      "domain_full_name": "http://www.lg.com/levant_ar",
+      "domain_code": "levant_ar",
+      "timezone": "NULL"
+    },
+    {
+      "resource": "bing",
+      "country_name": "Levant",
+      "domain_full_name": "http://www.lg.com/levant_en",
+      "domain_code": "levant_en",
+      "timezone": "NULL"
+    },
+    {
+      "resource": "bing",
+      "country_name": "Israel",
+      "domain_full_name": "http://www.lg.com/il",
+      "domain_code": "il",
+      "timezone": "NULL"
+    },
+    {
+      "resource": "bing",
+      "country_name": "Iran",
+      "domain_full_name": "http://www.lg.com/ir",
+      "domain_code": "ir",
+      "timezone": "NULL"
+    },
+    {
+      "resource": "bing",
+      "country_name": "Egypt",
+      "domain_full_name": "http://www.lg.com/eg_ar",
+      "domain_code": "eg_ar",
+      "timezone": "NULL"
+    },
+    {
+      "resource": "bing",
+      "country_name": "Egypt",
+      "domain_full_name": "http://www.lg.com/eg_en",
+      "domain_code": "eg_en",
+      "timezone": "NULL"
+    },
+    {
+      "resource": "bing",
+      "country_name": "Tunisia",
+      "domain_full_name": "http://www.lg.com/tn",
+      "domain_code": "tn",
+      "timezone": "NULL"
+    },
+    {
+      "resource": "bing",
+      "country_name": "Morocco",
+      "domain_full_name": "http://www.lg.com/ma",
+      "domain_code": "ma",
+      "timezone": "NULL"
+    },
+    {
+      "resource": "bing",
+      "country_name": "Algeria",
+      "domain_full_name": "http://www.lg.com/dz",
+      "domain_code": "dz",
+      "timezone": "NULL"
+    },
+    {
+      "resource": "bing",
+      "country_name": "SouthAfrica",
+      "domain_full_name": "http://www.lg.com/za",
+      "domain_code": "za",
+      "timezone": "NULL"
+    },
+    {
+      "resource": "bing",
+      "country_name": "Nigeria",
+      "domain_full_name": "http://www.lg.com/africa",
+      "domain_code": "africa",
+      "timezone": "NULL"
+    },
+    {
+      "resource": "bing",
+      "country_name": "Kenya",
+      "domain_full_name": "http://www.lg.com/eastafrica",
+      "domain_code": "eastafrica",
+      "timezone": "NULL"
+    },
+    {
+      "resource": "bing",
+      "country_name": "Australia",
+      "domain_full_name": "http://www.lg.com/au",
+      "domain_code": "au",
+      "timezone": "NULL"
+    },
+    {
+      "resource": "bing",
+      "country_name": "NewZealand",
+      "domain_full_name": "http://www.lg.com/nz",
+      "domain_code": "nz",
+      "timezone": "NULL"
+    },
+    {
+      "resource": "bing",
+      "country_name": "Indonesia",
+      "domain_full_name": "http://www.lg.com/id",
+      "domain_code": "id",
+      "timezone": "GMT-6"
+    },
+    {
+      "resource": "bing",
+      "country_name": "Malaysia",
+      "domain_full_name": "http://www.lg.com/my",
+      "domain_code": "my",
+      "timezone": "NULL"
+    },
+    {
+      "resource": "bing",
+      "country_name": "Philippines",
+      "domain_full_name": "http://www.lg.com/ph",
+      "domain_code": "ph",
+      "timezone": "GMT-5"
+    },
+    {
+      "resource": "bing",
+      "country_name": "Singapore",
+      "domain_full_name": "http://www.lg.com/sg",
+      "domain_code": "sg",
+      "timezone": "NULL"
+    },
+    {
+      "resource": "bing",
+      "country_name": "SriLanka",
+      "domain_full_name": "http://www.lg.com/lk",
+      "domain_code": "lk",
+      "timezone": "NULL"
+    },
+    {
+      "resource": "bing",
+      "country_name": "Thailand",
+      "domain_full_name": "http://www.lg.com/th",
+      "domain_code": "th",
+      "timezone": "GMT-6"
+    },
+    {
+      "resource": "bing",
+      "country_name": "Vietnam",
+      "domain_full_name": "http://www.lg.com/vn",
+      "domain_code": "vn",
+      "timezone": "GMT-7"
+    },
+    {
+      "resource": "bing",
+      "country_name": "Taiwan",
+      "domain_full_name": "http://www.lg.com/tw",
+      "domain_code": "tw",
+      "timezone": "NULL"
+    },
+    {
+      "resource": "bing",
+      "country_name": "India",
+      "domain_full_name": "http://www.lg.com/in",
+      "domain_code": "in",
+      "timezone": "GMT+1"
+    },
+    {
+      "resource": "bing",
+      "country_name": "Russia",
+      "domain_full_name": "http://www.lg.com/ru",
+      "domain_code": "ru",
+      "timezone": "NULL"
+    },
+    {
+      "resource": "bing",
+      "country_name": "Ukraine",
+      "domain_full_name": "http://www.lg.com/ua",
+      "domain_code": "ua",
+      "timezone": "NULL"
+    },
+    {
+      "resource": "bing",
+      "country_name": "Kazakhstan",
+      "domain_full_name": "http://www.lg.com/kz",
+      "domain_code": "kz",
+      "timezone": "GMT-7"
+    },
+    {
+      "resource": "bing",
+      "country_name": "China",
+      "domain_full_name": "http://www.lg.com/cn",
+      "domain_code": "cn",
+      "timezone": "NULL"
+    },
+    {
+      "resource": "bing",
+      "country_name": "Hongkong",
+      "domain_full_name": "http://www.lg.com/hk",
+      "domain_code": "hk",
+      "timezone": "GMT-7"
+    },
+    {
+      "resource": "bing",
+      "country_name": "Hongkong",
+      "domain_full_name": "http://www.lg.com/hk_en",
+      "domain_code": "hk_en",
+      "timezone": "GMT-7"
+    },
+    {
+      "resource": "bing",
+      "country_name": "Japan",
+      "domain_full_name": "http://www.lg.com/jp",
+      "domain_code": "jp",
+      "timezone": "GMT-5"
+    }
+  ]

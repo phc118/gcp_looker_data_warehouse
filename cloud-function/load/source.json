@@ -1,0 +1,159 @@
+{
+    "project": "se-korea-sandbox",
+    "datasource": [
+        {
+            "name": "adobeanalytics",
+            "number": "20",
+            "bigquery": {
+                "datasetId": "0120_prod_lge_rd_adobeanalytics"
+            }
+        },
+        {
+            "name": "bing",
+            "number": "26",
+            "bigquery": {
+                "datasetId": "0126_prod_lge_rd_bing"
+            }
+        },
+        {
+            "name": "brightcove",
+            "number": "24",
+            "bigquery": {
+                "datasetId": "0124_prod_lge_rd_brightcove"
+            }
+        },
+        {
+            "name": "cm360",
+            "number": "00",
+            "bigquery": {
+                "datasetId": "0100_prod_lge_rd_cm360"
+            }
+        },
+        {
+            "name": "concentrix",
+            "number": "27",
+            "bigquery": {
+                "datasetId": "0127_prod_lge_rd_concentrix"
+            }
+        },
+        {
+            "name": "dv360",
+            "number": "01",
+            "bigquery": {
+                "datasetId": "0101_prod_lge_rd_dv360"
+            }
+        },
+        {
+            "name": "edge",
+            "number": "25",
+            "bigquery": {
+                "datasetId": "0125_prod_lge_rd_edge"
+            }
+        },
+        {
+            "name": "flixmedia",
+            "number": "22",
+            "bigquery": {
+                "datasetId": "0122_prod_lge_rd_flixmedia"
+            }
+        },
+        {
+            "name": "ga360",
+            "number": "10",
+            "bigquery": {
+                "datasetId": "0110_prod_lge_rd_ga360"
+            }
+        },
+        {
+            "name": "gerp",
+            "number": "31",
+            "bigquery": {
+                "datasetId": "0131_prod_lge_rd_gerp"
+            }
+        },
+        {
+            "name": "gmpusa",
+            "number": "18",
+            "bigquery": {
+                "datasetId": "0118_prod_lge_rd_gmpusa"
+            }
+        },
+        {
+            "name": "googlesearch",
+            "number": "23",
+            "bigquery": {
+                "datasetId": "0123_prod_lge_rd_googlesearch"
+            }
+        },
+        {
+            "name": "lgcom",
+            "number": "32",
+            "bigquery": {
+                "datasetId": "0132_prod_lge_rd_lgcom"
+            }
+        },
+        {
+            "name": "lmds",
+            "number": "34",
+            "bigquery": {
+                "datasetId": "0134_prod_lge_rd_lmds"
+            }
+        },
+        {
+            "name": "magento",
+            "number": "30",
+            "bigquery": {
+                "datasetId": "0130_prod_lge_rd_magento"
+            }
+        },
+        {
+            "name": "memberadmin",
+            "number": "40",
+            "bigquery": {
+                "datasetId": "0140_prod_lge_rd_memberadmin"
+            }
+        },
+        {
+            "name": "sa360",
+            "number": "02",
+            "bigquery": {
+                "datasetId": "0102_prod_lge_rd_sa360"
+            }
+        },
+        {
+            "name": "sprinklr",
+            "number": "21",
+            "bigquery": {
+                "datasetId": "0121_prod_lge_rd_sprinklr"
+            }
+        },
+        {
+            "name": "newplantopia",
+            "number": "41",
+            "bigquery": {
+                "datasetId": "0141_prod_lge_rd_newplantopia"
+            }
+        },
+        {
+            "name": "epopcorn",
+            "number": "42",
+            "bigquery": {
+                "datasetId": "0142_prod_lge_rd_epopcorn"
+            }
+        },
+        {
+            "name": "nps",
+            "number": "43",
+            "bigquery": {
+                "datasetId": "0143_prod_lge_rd_nps"
+            }
+        },
+        {
+            "name": "skuexclusion",
+            "number": "43",
+            "bigquery": {
+                "datasetId": "0144_prod_lge_rd_skuexclusion"
+            }
+        }
+    ]
+}

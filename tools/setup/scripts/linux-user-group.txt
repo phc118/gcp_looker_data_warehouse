@@ -1,0 +1,26 @@
+###########################
+# Add "etluser" for new VM
+###########################
+
+# add common user - etluser
+sudo adduser etluser
+## create a password 
+
+sudo groupadd etlgroup
+
+sudo usermod -a -G etlgroup etluser
+
+# adm dip video plugdev google-sudoers
+sudo usermod -a -G google-sudoers etluser
+
+# change primary group to etlgroup
+sudo usermod -g etlgroup etluser
+
+
+###################################
+# ONLY for SFTP server - add etluser to sftp group
+sudo usermod -a -G sftp etluser
+###################################
+
+# VM 1 - ETL - api sources
+# VM 2 - FTP - SFTP for Adobe

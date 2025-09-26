@@ -1,0 +1,16 @@
+[
+    {
+      "job_name": "performance",
+      "fields": "video_name,video_duration,engagement_score,video_engagement_1,video_engagement_25,video_engagement_50,video_engagement_75,video_engagement_100",
+      "call_method": "GET",
+      "end_point": "/v1/data",
+      "content_type": "application/json"
+    },
+    {
+      "job_name": "engagement",
+      "fields": "video_name,video_duration,video_view,video_impression,play_rate,video_seconds_viewed,engagement_score",
+      "call_method": "GET",
+      "end_point": "/v1/data",
+      "content_type": "application/json"
+    }
+]

@@ -1,0 +1,162 @@
+{
+    "report": "SPRINKSIGHTS",
+    "reportingEngine": "LISTENING",
+    "startTime": "{START_TIME}",
+    "endTime": "{END_TIME}",
+    "timeZone": "Asia/Seoul",
+    "page": 0,
+    "pageSize": 1000,
+    "filters": [
+        {
+            "dimensionName": "SPAM_CAT",
+            "filterType": "NIN",
+            "values": [
+                "Advertisements",
+                "Inappropriate Content"
+            ],
+            "details": {
+                "contentType": "DB_FILTER",
+                "OLD_DIM_NAME": "SPAM_CAT"
+            }
+        },
+        {
+            "dimensionName": "LST_THEME_TAG",
+            "filterType": "NIN",
+            "values": [
+                "HA_Garbage_General",
+                "BS-Projector Garbage"
+            ],
+            "details": {
+                "contentType": "DB_FILTER",
+                "OLD_DIM_NAME": "THEME_TAGS",
+                "nameQueryLookupSupported": "true",
+                "EXIST_FILTER": false
+            }
+        },
+        {
+            "dimensionName": "LST_DOMAIN_LIST",
+            "filterType": "NIN",
+            "values": [
+                "5e41803aa46889190f015b3a",
+                "5ea998723690bd5f9aa9defb"
+            ],
+            "details": {
+                "contentType": "DB_FILTER",
+                "dF": true,
+                "OLD_DIM_NAME": "DOMAIN_LIST",
+                "EXIST_FILTER": false
+            }
+        },
+        {
+            "dimensionName": "POST_TYPE",
+            "filterType": "NIN",
+            "values": [
+                "T"
+            ],
+            "details": {
+                "contentType": "DB_FILTER",
+                "dF": true,
+                "OLD_DIM_NAME": "POST_TYPE",
+                "EXIST_FILTER": false
+            }
+        },
+        {
+            "dimensionName": "TOPIC_IDS",
+            "filterType": "IN",
+            "values": [
+                "61810cad617bc90c5f2ec3d0",
+                "6181ecaa56ddd40da2ebdae1",
+                "6181ed9b29754078fcfddcaf",
+                "6181ed0929754078fcfdbced",
+                "6181ecda56ddd40da2ebe231",
+                "6181ed4229754078fcfdca0b",
+                "6181ed7329754078fcfdd49d",
+                "61810d8e63c55c5bd25e4eae",
+                "634e5a52f5f4963787fdfe40",
+                "6181edc729754078fcfde525",
+                "6181edf629754078fcfdedff",
+                "6181ee1d29754078fcfdf4c0",
+                "62a7ea6ebde739423463d756",
+                "628cc8d7f09b023f96da9e7c",
+                "62a9333991e6a77fbfc03d2b",
+                "6286130809b5932db50ef10f",
+                "62908e6fc151035f15d33dd2"
+            ],
+            "details": {
+                "contentType": "DB_FILTER",
+                "DRILLDOWN": false,
+                "dF": true,
+                "OLD_DIM_NAME": "TOPIC",
+                "EXIST_FILTER": false,
+                "nameQueryLookupSupported": "true"
+            }
+        }
+    ],
+    "groupBys": [
+        {
+            "heading": "SN_CREATED_TIME_0",
+            "dimensionName": "SN_CREATED_TIME",
+            "groupType": "DATE_HISTOGRAM",
+            "details": {
+                "isDateTypeDimension": true,
+                "interval": "1d"
+            }
+        },
+        {
+            "heading": "SPECIFIC_THEME_TAG_KPI_Country_All_1",
+            "dimensionName": "SPECIFIC_THEME_TAG_KPI-Country-All",
+            "groupType": "FIELD",
+            "details": {}
+        },
+        {
+            "heading": "TOPIC_IDS_2",
+            "dimensionName": "TOPIC_IDS",
+            "groupType": "FIELD",
+            "details": {}
+        }
+    ],
+    "projections": [
+        {
+            "heading": "M_SPRINKSIGHTS_MENTIONS_COUNT_0",
+            "measurementName": "MENTIONS_COUNT",
+            "aggregateFunction": "SUM"
+        },
+        {
+            "heading": "M_SPRINKSIGHTS_NEG_SEN_1",
+            "measurementName": "NEG_SEN",
+            "aggregateFunction": "SUM"
+        },
+        {
+            "heading": "M_SPRINKSIGHTS_POS_SEN_2",
+            "measurementName": "POS_SEN",
+            "aggregateFunction": "SUM"
+        },
+        {
+            "heading": "M_SPRINKSIGHTS_NEU_SEN_3",
+            "measurementName": "NEU_SEN",
+            "aggregateFunction": "SUM"
+        }
+    ],
+    "projectionDecorations": [],
+    "sorts": [
+        {
+            "heading": "M_SPRINKSIGHTS_MENTIONS_COUNT_0",
+            "order": "ASC"
+        }
+    ],
+    "additional": {
+        "Timezone": "Asia/Seoul",
+        "dashboardWidget": "true",
+        "moduleType": "LISTENING",
+        "widgetId": "6359d8b43393bf19898d7890",
+        "exportInfo": "false",
+        "dashboardId": "6282eab4080864258e74a179",
+        "engine": "LISTENING",
+        "showTotal": "false",
+        "chartType": "MULTI_AXES_PIVOT_TABLE",
+        "TABULAR": "true",
+        "option": "CUSTOM"
+    },
+    "skipResolve": false,
+    "jsonResponse": false
+}

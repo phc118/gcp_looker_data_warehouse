@@ -1,0 +1,35 @@
+{
+  "auth": {
+    "clientId": "uvn6mtkas259m7bzzwxrregk",
+    "clientSecret": ""
+  },
+  "apiUrl": "https://api2.sprinklr.com",
+  "storage": {
+    "bucket": ""
+  },
+  "templateFilePath": "template",
+  "outputFilePath": "output",
+  "template":{
+    "30.bootstrap_partner_accounts": {
+      "rangeCode": "d",
+      "httpMethod": "get",
+      "apiPath": "/api/v1/bootstrap/resources",
+      "templateFile": "30.BootStrap_PARTNER_ACCOUNTS.json",
+      "outFile": "30.BootStrap_PARTNER_ACCOUNTS.json"
+    },
+    "31_engagement_reach_paid_ha": {
+      "rangeCode": "m",
+      "httpMethod": "post",
+      "apiPath": "/api/v1/reports/query",
+      "templateFile": "31_Engagement_Reach_Paid_HA.json",
+      "outFile": "31_Engagement_Reach_Paid_HA.json"
+    },
+    "31_engagement_reach_paid_he": {
+      "rangeCode": "d",
+      "httpMethod": "post",
+      "apiPath": "/api/v1/reports/query",
+      "templateFile": "31_Engagement_Reach_Paid_HE.json",
+      "outFile": "31_Engagement_Reach_Paid_HE.json"
+    }
+  }
+}

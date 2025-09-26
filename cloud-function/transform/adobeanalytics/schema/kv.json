@@ -1,0 +1,4 @@
+[
+  {"name": "key","type": "STRING"},
+  {"name": "value","type": "STRING"}
+]

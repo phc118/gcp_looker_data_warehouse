@@ -1,0 +1,100 @@
+from enum import Enum
+import enum
+
+class GCS_BUCKET(Enum):
+    TRANSFORM_BUCKET_API = "mmse-etl-02-transform-apisource-dev"
+    TRANSFORM_BUCKET_ADOBE = "mmse-etl-02-transform-adobe-dev"
+    TRANSFORM_BUCKET_NPS = "mmse-etl-02-transform-nps-dev"
+    TRANSFORM_BUCKET_NEWPLANTOPIA = "mmse-etl-02-transform-manual-newplantopia-dev"
+    TRANSFORM_BUCKET_FLIXMEDIA = "mmse-etl-02-transform-manual-flixmedia-dev"
+    TRANSFORM_BUCKET_MEMBERADMIN = "mmse-etl-02-transform-manual-memberadmin-dev"
+    TRANSFORM_BUCKET_GMPUSA = "mmse-etl-02-transform-manual-gmpusa-dev"
+    TRANSFORM_BUCKET_CONCENTRIX = "mmse-etl-02-transform-manual-concentrix-dev"
+    TRANSFORM_BUCKET_SKU_EXCLUSION = "mmse-etl-02-transform-manual-skuexclusion-dev"    
+      
+    LOAD_BUCKET_ALL = "mmse-etl-03-load-all-dev"
+    LOAD_BUCKET_ADOBE = "mmse-etl-03-load-adobe-dev"
+    LOAD_BUCKET_MANUAL = "mmse-etl-03-load-manual-dev"
+    LOAD_BUCKET_API = "mmse-etl-03-load-apisource-dev"
+
+class BIGQUERY_DATASET(Enum):
+    CAMPAIGN_MANAGER = "0100_prod_lge_rd_gmp_cm"
+    DISPLAY_VIDEO = "0101_prod_lge_rd_gmp_dv"
+    SEARCH_ADS = "0102_prod_lge_rd_gmp_sa"
+    GOOGLE_ANALYITCS = "0103_prod_lge_rd_gmpusa"
+    ADOBE_ANALYTICS = "0120_prod_lge_rd_adobeanalytics"
+    SPRINKLR = "0121_prod_lge_rd_sprinklr"
+    FLIXMEDIA = "0122_prod_lge_rd_flixmedia"
+    GOOGLE_SEARCH_CONCOLE = "0123_prod_lge_rd_googlesearch"
+    BRIGHTCOVE = "0124_prod_lge_rd_brightcove"
+    EDGE = "0125_prod_lge_rd_edge"
+    BING = "0126_prod_lge_rd_bing"
+    CONCENTRIX = "0127_prod_lge_rd_concentrix"
+    MAGENTO = "0130_prod_lge_rd_magento"
+    GERP = "0131_prod_lge_rd_gerp"
+    LGCOM = "0132_prod_lge_rd_lgcom"
+    LSDS = "0133_prod_lge_rd_lmds"
+    MEMBERADMIN = "0140_dev_lge_rd_memberadmin"
+    NEWPLANTOPIA = "0141_dev_lge_rd_newplantopia"
+    EPOPCORN = "0142_prod_lge_rd_epopcorn"
+    NPS = "0143_prod_lge_rd_nps"
+    SKU_EXCLUSION = "0144_prod_lge_rd_skuexclusion"
+    META = "0199_prod_lge_rd_meta"
+
+
+class FUNCTION_NAME(Enum):
+    TRANSFORM_CONCENTRIX = "mmse-etl-02-transform-manual-concentrix-dev_function"
+    TRANSFORM_FLIXMEDIA = "mmse-etl-02-transform-manual-flixmedia-dev_function"
+    TRANSFORM_GMP_USA = "mmse-etl-02-transform-manual-gmpusa-dev_function"
+    TRANSFORM_MEMBERADMIN = "mmse-etl-02-transform-manual-memberadmin-dev_function"
+    TRANSFORM_NEWPLANTOPIA = "mmse-etl-02-transform-manual-newplantopia-dev_function"
+    TRANSFORM_SKU_EXCLUSION = "mmse-etl-02-transform-manual-skuexclusion-dev_function"
+    LOAD_API = "mmse-etl-02-transform-nps-dev_function"
+    LOAD_ALL = "mmse-etl-03-load-apisource-dev_function"
+    LOAD_MANUAL = "mmse-etl-03-load-manual-dev_function"
+    MONITORING = "mmse-etl-99-monitoring-dev_function"
+
+class PREFIX(Enum):
+    CAMPAIGN_MANAGER = "cm360"
+    DISPLAY_VIDEO = "dv360"
+    SEARCH_ADS = "sa360"
+    GMP_USA = "gmpusa"
+    ADOBE_ANALYTICS = "adobeanalytics"
+    SPRINKLR = "sprinklr"
+    FLIXMEDIA = "flixmedia"
+    GOOGLE_SEARCH_CONCOLE = "googlesearch"
+    BRIGHTCOVE = "brightcove"
+    EDGE = "edge"
+    BING = "bing"
+    CONCENTRIX = "concentrix"
+    MAGENTO = "magento"
+    GERP = "gerp"
+    LGCOM = "lgcom"
+    LSDS = "lmds"
+    GOOGLE_ANALYITCS = "ga360"
+    MEMBERADMIN = "memberadmin"
+    NEWPLANTOPIA = "newplantopia"
+    EPOPCORN = "epopcorn"
+    NPS = "nps"
+    SKU_EXCLUSION = "skuexclusion"
+
+class TYPE(Enum):
+    TIMESTAMP = "TIMESTAMP"
+    STRING = "STRING"
+    FLOAT = "FLOAT"
+    INTEGER = "INTEGER"
+    BOOL = "BOOLEAN"
+
+class ETC(Enum):
+    JSON_FILE = ".json"
+    CSV_FILE = ".csv"
+    
+    UTF_8 = "utf-8"
+    UTF_16 = "utf-16"
+    ERROR_JSON_FILE = "/error.json"
+
+    EXTRACT = "EXTRACT"
+    TRANSFORM_STEP = "TRANSFORM"
+    LOAD_STEP = "LOAD"
+
+    ERROR_CHECK_TABLE = "error_monitoring"

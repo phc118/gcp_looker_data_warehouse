@@ -1,0 +1,30 @@
+{
+    "bq-transfer-02": {
+        "comment": "You need to run this in the DESTINATION PROJECT",
+        "name": "BQ Transfer name that will show in GCP Console",
+        "schedule_options": "every 24 hours",
+        "overwrite_destination_table": true,
+        "source": {
+            "source_project_id": "source-project-{GCP_ENV}",
+            "source_dataset_id": "0105_{GCP_ENV}_something"
+        },
+        "destination": {
+            "dest_project_id": "dest-project-{GCP_ENV}",
+            "dest_dataset_id": "0105_{GCP_ENV}_something"
+        }
+    },
+    "bq-transfer-03": {
+        "comment": " BQ Data Transfer will be created as the Service Account User if you use a Service Account",
+        "name": "BQ Transfer name that will show in GCP Console",
+        "schedule_options": "every day at 09:01",
+        "overwrite_destination_table": true,
+        "source": {
+            "source_project_id": "source-project-{GCP_ENV}",
+            "source_dataset_id": "0106_{GCP_ENV}_something"
+        },
+        "destination": {
+            "dest_project_id": "dest-project-{GCP_ENV}",
+            "dest_dataset_id": "0106_{GCP_ENV}_something"
+        }
+    },
+}

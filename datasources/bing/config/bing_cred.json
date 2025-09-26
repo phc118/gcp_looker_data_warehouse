@@ -1,0 +1,5 @@
+{
+  "api_key": "GCP_BING_API_KEY",
+  "project_id": "{GCP_PROJECT_ID}",
+  "secret_id": "Bing"
+}

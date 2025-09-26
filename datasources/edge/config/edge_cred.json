@@ -1,0 +1,5 @@
+{
+  "token": "GCP_EDGE_TOKEN",
+  "project_id": "{GCP_PROJECT_ID}",
+  "secret_id": "Edge"
+}

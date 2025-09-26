@@ -1,0 +1,27 @@
+{
+    "id": "push_data_to_gcs",
+    "specversion": "1.0",
+    "title": "push_data_to_gcs",
+    "description": "poll output folder",
+    "type": "object",
+    "datasources": {
+        "bing": "api source",
+        "brightcove": "api source",
+        "edge": "api source",
+        "googlesearch": "api source",
+        "sprinklr": "api source"
+    },
+    "properties": {
+        "ETL_00_ARCHIVE_BUCKET_NAME": "mmse-etl-00-etl-archive-dev",
+        "ETL_03_LOAD_BUCKET_NAME": "mmse-etl-03-load-apisource-dev",
+        "LOC_01_RAW_DATA_FOLDER": "output/",
+        "LOC_02_TRANSFORMED_DATA_FOLDER": "output/transform/",
+        "GCS_01_RAW_DATA_FOLDER": "apisource/01_extracted_data/",
+        "GCS_02_TRANSFORMED_DATA_FOLDER": "apisource/02_transformed_data/",
+        "LOC_GCS_PUSHED_FOLDER": "output/03_pushed_to_gcs/",
+        "LOC_04_ARCHIVE_E_FOLDER": "output/archive/01_extracted_data/",
+        "LOC_04_ARCHIVE_TR_FOLDER": "output/archive/02_transformed/"
+    },
+    "comment01": "just a comment section",
+    "comment02": "just a comment section"
+}

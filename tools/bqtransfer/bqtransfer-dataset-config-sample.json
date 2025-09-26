@@ -1,0 +1,15 @@
+{
+    "bq-transfer-02": {
+        "name": "BQ Transfer name",
+        "schedule_options": "every 24 hours",
+        "overwrite_destination_table": true,
+        "source": {
+            "source_project_id": "source-project-{GCP_ENV}",
+            "source_dataset_id": "0105_{GCP_ENV}_something"
+        },
+        "destination": {
+            "dest_project_id": "dest-project-{GCP_ENV}",
+            "dest_dataset_id": "0105_{GCP_ENV}_something"
+        }
+    }
+}

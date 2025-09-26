@@ -1,0 +1,21 @@
+
+# BING
+1 0 * * * /bin/bash /home/etluser/client-lge-gcp-looker/tools/scripts/start.sh bing dev
+30 0 * * * /bin/bash /home/etluser/client-lge-gcp-looker/tools/scripts/start.sh bing_transform dev
+
+# Brightcove
+1 1 * * * /bin/bash /home/etluser/client-lge-gcp-looker/tools/scripts/start.sh brightcove dev
+30 1 * * * /bin/bash /home/etluser/client-lge-gcp-looker/tools/scripts/start.sh brightcove_transform dev
+
+# Google Search
+1 2 * * * /bin/bash /home/etluser/client-lge-gcp-looker/tools/scripts/start.sh googlesearch dev
+30 2 * * * /bin/bash /home/etluser/client-lge-gcp-looker/tools/scripts/start.sh googlesearch_transform dev
+
+# Sprinklr
+1 3 * * * /bin/bash /home/etluser/client-lge-gcp-looker/tools/scripts/start.sh sprinklr dev
+30 3 * * * /bin/bash /home/etluser/client-lge-gcp-lookertools/scripts/start.sh sprinklr_transform dev
+
+# Edge
+1 4 * * * /bin/bash /home/etluser/client-lge-gcp-looker/tools/scripts/start.sh edge dev
+50 4 * * * /bin/bash /home/etluser/client-lge-gcp-looker/tools/scripts/start.sh edge_transform dev
+

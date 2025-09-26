@@ -1,0 +1,43 @@
+{
+    "reportingEngine": "PLATFORM",
+    "report": "ACCOUNT_INSIGHTS",
+    "startTime": __TIMEFROM__ ,     
+    "endTime": __TIMETO__ , 
+    "timeZone": "Asia/Seoul",
+    "page": 0,
+    "pageSize": 2000,
+    "groupBys": [
+       {
+            "heading": "ACCOUNT_ID",
+            "dimensionName": "ACCOUNT_ID",
+            "groupType": "FIELD"
+        },{
+            "heading": "COUNTRY",
+            "dimensionName": "ACCOUNT_CUSTOM_PROPERTY",
+            "groupType": "FIELD",
+            "details": {
+            "srcType": "CUSTOM",
+            "clientId": 5963,
+            "fieldName": "57a4dd75e4b0846d2d1c1277",
+            "isSecureField": "false"
+          }
+        },
+        {
+            "heading": "SN_TYPE",
+            "dimensionName": "SN_TYPE",
+            "groupType": "FIELD"
+        }
+    ],
+    "projections": [
+      {
+        "measurementName": "FOLLOWERS_COUNT",
+        "aggregateFunction": "SUM",
+        "heading": "FOLLOWERS_COUNT"
+      },
+      {
+        "measurementName": "FACEBOOK_PAGE_FANS",
+        "aggregateFunction": "SUM",
+        "heading": "FACEBOOK_PAGE_FANS"
+      }
+    ]
+}

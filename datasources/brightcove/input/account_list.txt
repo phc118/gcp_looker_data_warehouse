@@ -1,0 +1,79 @@
++-----+------------+--------------+----------------------+------------+------------------+-------------+--------------+--------------+------------+----------+----------+---------------+--------------+
+| seq | resource   | country_code | country_name         | subsidiary | domain_full_name | domain_code | channel_code | channel_name | start_date | timezone | use_flag | account_name  | project_name |
++-----+------------+--------------+----------------------+------------+------------------+-------------+--------------+--------------+------------+----------+----------+---------------+--------------+
+| 265 | brightCove | NULL         | USA                  | LGEUS      | NULL             | us          | NULL         | NULL         | NULL       | GMT-5    | Y        | 1665893145001 | NULL         |
+| 266 | brightCove | NULL         | Canada               | LGECI      | NULL             | ca_en       | NULL         | NULL         | NULL       | GMT-4    | Y        | 1697700422001 | NULL         |
+| 267 | brightCove | NULL         | Canada               | LGECI      | NULL             | ca_fr       | NULL         | NULL         | NULL       | GMT-4    | Y        | 1697700423001 | NULL         |
+| 268 | brightCove | NULL         | Germany              | LGEDG      | NULL             | de          | NULL         | NULL         | NULL       | GMT-1    | Y        | 1690282274001 | NULL         |
+| 269 | brightCove | NULL         | Switzerland          | LGEAG      | NULL             | ch_de       | NULL         | NULL         | NULL       | GMT-1    | Y        | 1846191946001 | NULL         |
+| 270 | brightCove | NULL         | Switzerland          | LGEAG      | NULL             | ch_fr       | NULL         | NULL         | NULL       | GMT-1    | Y        | 1846191945001 | NULL         |
+| 271 | brightCove | NULL         | Austria              | LGEAG      | NULL             | at          | NULL         | NULL         | NULL       | GMT-1    | Y        | 1845991525001 | NULL         |
+| 272 | brightCove | NULL         | Netherlands          | LGEBN      | NULL             | nl          | NULL         | NULL         | NULL       | GMT+2    | Y        | 1845991530001 | NULL         |
+| 273 | brightCove | NULL         | Belgium              | LGEBN      | NULL             | be_fr       | NULL         | NULL         | NULL       | GMT-1    | Y        | 1846191938001 | NULL         |
+| 274 | brightCove | NULL         | United Kingdom       | LGEUK      | NULL             | uk          | NULL         | NULL         | NULL       | GMT-3    | Y        | 1432358930001 | NULL         |
+| 275 | brightCove | NULL         | Sweden               | LGESW      | NULL             | se          | NULL         | NULL         | NULL       | GMT-7    | Y        | 1845991531001 | NULL         |
+| 276 | brightCove | NULL         | Norway               | LGESW      | NULL             | no          | NULL         | NULL         | NULL       | GMT+0    | Y        | 1846191942001 | NULL         |
+| 277 | brightCove | NULL         | Denmark              | LGESW      | NULL             | dk          | NULL         | NULL         | NULL       | GMT-2    | Y        | 1845991538001 | NULL         |
+| 278 | brightCove | NULL         | Finland              | LGESW      | NULL             | fi          | NULL         | NULL         | NULL       | GMT+1    | Y        | 1846191934001 | NULL         |
+| 279 | brightCove | NULL         | Spain                | LGEES      | NULL             | es          | NULL         | NULL         | NULL       | GMT-2    | Y        | 1690282275001 | NULL         |
+| 280 | brightCove | NULL         | Portugal             | LGEPT      | NULL             | pt          | NULL         | NULL         | NULL       | GMT-3    | Y        | 1846191935001 | NULL         |
+| 281 | brightCove | NULL         | France               | LGEFS      | NULL             | fr          | NULL         | NULL         | NULL       | GMT-7    | Y        | 1690282276001 | NULL         |
+| 282 | brightCove | NULL         | Italy                | LGEIS      | NULL             | it          | NULL         | NULL         | NULL       | GMT-7    | Y        | 1690282278001 | NULL         |
+| 283 | brightCove | NULL         | Greece               | LGEHS      | NULL             | gr          | NULL         | NULL         | NULL       | GMT-5    | Y        | 1845991522001 | NULL         |
+| 284 | brightCove | NULL         | Poland               | LGEPL      | NULL             | pl          | NULL         | NULL         | NULL       | GMT-5    | Y        | 1695959173001 | NULL         |
+| 285 | brightCove | NULL         | Czech Republic       | LGECZ      | NULL             | cz          | NULL         | NULL         | NULL       | GMT-1    | Y        | 1845991534001 | NULL         |
+| 286 | brightCove | NULL         | Slovakia             | LGECE      | NULL             | sk          | NULL         | NULL         | NULL       | GMT+0    | Y        | 1846191944001 | NULL         |
+| 287 | brightCove | NULL         | Latvia               | LGELA      | NULL             | lv          | NULL         | NULL         | NULL       | GMT-4    | Y        | 1846191930001 | NULL         |
+| 288 | brightCove | NULL         | Lithuania            | LGECE      | NULL             | lt          | NULL         | NULL         | NULL       | GMT-2    | Y        | 1845991527001 | NULL         |
+| 289 | brightCove | NULL         | Estonia              | LGECE      | NULL             | ee          | NULL         | NULL         | NULL       | GMT+1    | Y        | 1846191941001 | NULL         |
+| 290 | brightCove | NULL         | Hungary              | LGEMK      | NULL             | hu          | NULL         | NULL         | NULL       | GMT+1    | Y        | 1845991529001 | NULL         |
+| 291 | brightCove | NULL         | Bulgaria             | LGECE      | NULL             | bg          | NULL         | NULL         | NULL       | GMT+1    | Y        | 1846191932001 | NULL         |
+| 292 | brightCove | NULL         | Croatia              | LGECE      | NULL             | hr          | NULL         | NULL         | NULL       | GMT-6    | Y        | 1845991536001 | NULL         |
+| 293 | brightCove | NULL         | Serbia               | LGECE      | NULL             | rs          | NULL         | NULL         | NULL       | GMT+2    | Y        | 1846191943001 | NULL         |
+| 294 | brightCove | NULL         | Romania              | LGERO      | NULL             | ro          | NULL         | NULL         | NULL       | GMT-3    | Y        | 1845991533001 | NULL         |
+| 295 | brightCove | NULL         | Brazil               | LGEBR      | NULL             | br          | NULL         | NULL         | NULL       | GMT-2    | Y        | 1697700435001 | NULL         |
+| 296 | brightCove | NULL         | Mexico               | LGEMS      | NULL             | mx          | NULL         | NULL         | NULL       | GMT+0    | Y        | 1697700434001 | NULL         |
+| 297 | brightCove | NULL         | Panama               | LGEPS      | NULL             | pa          | NULL         | NULL         | NULL       | GMT-5    | Y        | 1845991526001 | NULL         |
+| 298 | brightCove | NULL         | Panama               | LGEPS      | NULL             | pa_en       | NULL         | NULL         | NULL       | GMT-4    | Y        | 2069665230001 | NULL         |
+| 299 | brightCove | NULL         | Ecuador              | LGEPS      | NULL             | ec          | NULL         | NULL         | NULL       | GMT+1    | Y        | 2805099806001 | NULL         |
+| 300 | brightCove | NULL         | Colombia             | LGECB      | NULL             | co          | NULL         | NULL         | NULL       | GMT-3    | Y        | 1695959095001 | NULL         |
+| 301 | brightCove | NULL         | Chile                | LGECL      | NULL             | cl          | NULL         | NULL         | NULL       | GMT-4    | Y        | 1697700416001 | NULL         |
+| 302 | brightCove | NULL         | Peru                 | LGEPR      | NULL             | pe          | NULL         | NULL         | NULL       | GMT-4    | Y        | 1697700417001 | NULL         |
+| 303 | brightCove | NULL         | Argentina            | LGEAR      | NULL             | ar          | NULL         | NULL         | NULL       | GMT-3    | Y        | 1697700415001 | NULL         |
+| 304 | brightCove | NULL         | United Arab Emirates | LGEGF      | NULL             | ae          | NULL         | NULL         | NULL       | GMT-6    | Y        | 1695959174001 | NULL         |
+| 305 | brightCove | NULL         | United Arab Emirates | LGEGF      | NULL             | ae_ar       | NULL         | NULL         | NULL       | GMT-6    | Y        | 2069665231001 | NULL         |
+| 306 | brightCove | NULL         | Saudi Arabia         | LGESB      | NULL             | sa_en       | NULL         | NULL         | NULL       | GMT+3    | Y        | 4850594346001 | NULL         |
+| 307 | brightCove | NULL         | Saudi Arabia         | LGESB      | NULL             | sa          | NULL         | NULL         | NULL       | GMT+3    | Y        | 1846191940001 | NULL         |
+| 308 | brightCove | NULL         | Turkey               | LGETK      | NULL             | tr          | NULL         | NULL         | NULL       | GMT+3    | Y        | 1686375404001 | NULL         |
+| 309 | brightCove | NULL         | Levant               | LGELF      | NULL             | levant_en   | NULL         | NULL         | NULL       | GMT+1    | Y        | 1846191948001 | NULL         |
+| 310 | brightCove | NULL         | Levant               | LGELF      | NULL             | levant_ar   | NULL         | NULL         | NULL       | GMT-6    | Y        | 1846191947001 | NULL         |
+| 311 | brightCove | NULL         | Israel               | LGEYK      | NULL             | il          | NULL         | NULL         | NULL       | GMT+3    | Y        | 1697700426001 | NULL         |
+| 312 | brightCove | NULL         | Iran                 | LGEIR      | NULL             | ir          | NULL         | NULL         | NULL       | GMT-5    | Y        | 1697700419001 | NULL         |
+| 313 | brightCove | NULL         | Egypt                | LGEEG      | NULL             | eg_en       | NULL         | NULL         | NULL       | GMT-2    | Y        | 1845991540001 | NULL         |
+| 314 | brightCove | NULL         | Egypt                | LGEEG      | NULL             | eg_ar       | NULL         | NULL         | NULL       | GMT+1    | Y        | 1845991541001 | NULL         |
+| 315 | brightCove | NULL         | Tunisia              | LGETU      | NULL             | tn          | NULL         | NULL         | NULL       | GMT+0    | Y        | 1845991532001 | NULL         |
+| 316 | brightCove | NULL         | Morocco              | LGEMC      | NULL             | ma          | NULL         | NULL         | NULL       | GMT-7    | Y        | 1845991521001 | NULL         |
+| 317 | brightCove | NULL         | Algeria              | LGEAS      | NULL             | dz          | NULL         | NULL         | NULL       | GMT+3    | Y        | 1845991528001 | NULL         |
+| 318 | brightCove | NULL         | South Africa         | LGESA      | NULL             | za          | NULL         | NULL         | NULL       | GMT+2    | Y        | 1697700425001 | NULL         |
+| 319 | brightCove | NULL         | Nigeria              | LGEAF      | NULL             | africa      | NULL         | NULL         | NULL       | GMT-1    | Y        | 1845991500001 | NULL         |
+| 320 | brightCove | NULL         | Kenya                | LGEEF      | NULL             | eastafrica  | NULL         | NULL         | NULL       | GMT-3    | Y        | 2805099807001 | NULL         |
+| 321 | brightCove | NULL         | Australia            | LGEAP      | NULL             | au          | NULL         | NULL         | NULL       | GMT-5    | Y        | 1690282273001 | NULL         |
+| 322 | brightCove | NULL         | New Zealand          | LGEAP      | NULL             | nz          | NULL         | NULL         | NULL       | GMT+0    | Y        | 1690282279001 | NULL         |
+| 323 | brightCove | NULL         | Indonesia            | LGEIN      | NULL             | id          | NULL         | NULL         | NULL       | GMT-6    | Y        | 1690282277001 | NULL         |
+| 324 | brightCove | NULL         | Malaysia             | LGEML      | NULL             | my          | NULL         | NULL         | NULL       | GMT+0    | Y        | 1695959090001 | NULL         |
+| 325 | brightCove | NULL         | Philippines          | LGEPH      | NULL             | ph          | NULL         | NULL         | NULL       | GMT-3    | Y        | 1695959171001 | NULL         |
+| 326 | brightCove | NULL         | Singapore            | LGESL      | NULL             | sg          | NULL         | NULL         | NULL       | GMT+0    | Y        | 1695959172001 | NULL         |
+| 327 | brightCove | NULL         | Sri Lanka            | LGESL      | NULL             | lk          | NULL         | NULL         | NULL       | GMT+2    | Y        | 3948005078001 | NULL         |
+| 328 | brightCove | NULL         | Thailand             | LGETH      | NULL             | th          | NULL         | NULL         | NULL       | GMT-6    | Y        | 1697700429001 | NULL         |
+| 329 | brightCove | NULL         | Vietnam              | LGEVN      | NULL             | vn          | NULL         | NULL         | NULL       | GMT-7    | Y        | 1697700430001 | NULL         |
+| 330 | brightCove | NULL         | Taiwan               | LGETT      | NULL             | tw          | NULL         | NULL         | NULL       | GMT-7    | Y        | 1697700433001 | NULL         |
+| 331 | brightCove | NULL         | India                | LGEIL      | NULL             | in          | NULL         | NULL         | NULL       | GMT-2    | Y        | 1697700427001 | NULL         |
+| 332 | brightCove | NULL         | Russia               | LGERA      | NULL             | ru          | NULL         | NULL         | NULL       | GMT-6    | Y        | 1697700418001 | NULL         |
+| 333 | brightCove | NULL         | Ukraine              | LGEUR      | NULL             | ua          | NULL         | NULL         | NULL       | GMT+2    | Y        | 1845991543001 | NULL         |
+| 334 | brightCove | NULL         | Kazakhstan           | LGEKZ      | NULL             | kz          | NULL         | NULL         | NULL       | GMT+3    | Y        | 1845991542001 | NULL         |
+| 335 | brightCove | NULL         | China                | LGECH      | NULL             | cn          | NULL         | NULL         | NULL       | GMT-7    | Y        | 1697700432001 | NULL         |
+| 336 | brightCove | NULL         | Hongkong             | LGEHK      | NULL             | hk_en       | NULL         | NULL         | NULL       | GMT-2    | Y        | 1846191936001 | NULL         |
+| 337 | brightCove | NULL         | Hongkong             | LGEHK      | NULL             | hk          | NULL         | NULL         | NULL       | GMT-2    | Y        | 1846191937001 | NULL         |
+| 338 | brightCove | NULL         | Japan                | LGEJP      | NULL             | jp          | NULL         | NULL         | NULL       | GMT+3    | Y        | 1697700428001 | NULL         |
+| 339 | brightCove | NULL         | South Korea          | LGEHQ      | NULL             | global      | NULL         | NULL         | NULL       | GMT+9    | Y        | 3695997546001 | NULL         |
++-----+------------+--------------+----------------------+------------+------------------+-------------+--------------+--------------+------------+----------+----------+---------------+--------------+
